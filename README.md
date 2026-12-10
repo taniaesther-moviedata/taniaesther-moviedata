@@ -6,6 +6,10 @@ Llegué al análisis de datos desde el cine. Me formé en guion para cine y tele
 
 ## Proyectos
 
+### 🍿 [Predicción de taquilla por saga](https://github.com/taniaesther-moviedata/prediccion-taquilla-sagas)
+¿Cuánto recaudará la próxima entrega de una saga? Previsión de *Dune: Part Three* y *Avengers: Doomsday* en EE. UU. que combina el *tracking* de la industria con la caída semanal de las entregas anteriores y de películas comparables de la misma temporada. Cinco métodos validados con *leave-one-out*: con los Avengers, las curvas de comparables (8 % de error) aciertan más que un ARIMA (20 %). Dashboard en Streamlit y actualización semanal con datos reales.
+`Python` · `statsmodels` · `series temporales` · `Streamlit`
+
 ### 🎬 [Taquilla España · Top 25 semanal](https://github.com/taniaesther-moviedata/taquilla_espana_top25)
 Boletín y dashboard semanal de la taquilla de fin de semana en España, a partir de los PDF del Ministerio de Cultura. Extracción y validación con Python, histórico acumulado y comparación con la semana anterior y con las cuatro anteriores.
 `Python` · `pdfplumber` · `pandas` · `dashboard`
@@ -23,7 +27,7 @@ Ejercicios de la formación: SQL y modelado, MongoDB, Power BI, Python y consumo
 
 ## Herramientas
 
-SQL (MySQL) · Python (pandas, matplotlib, seaborn) · Power BI (DAX, Power Query) · Git
+SQL (MySQL) · Python (pandas, matplotlib, seaborn, statsmodels) · Power BI (DAX, Power Query) · Streamlit · Git
 
 ## Formación
 
